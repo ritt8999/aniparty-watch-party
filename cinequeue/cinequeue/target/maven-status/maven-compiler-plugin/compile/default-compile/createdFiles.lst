@@ -1,0 +1,12 @@
+com\aniparty\PartyMessage.class
+com\aniparty\HomeController.class
+com\aniparty\WatchPartyWebSocketConfiguration.class
+com\aniparty\WatchPartyWebSocketHandler.class
+com\aniparty\WatchPartyService$HostRoom.class
+com\aniparty\PartySnapshot.class
+com\aniparty\WatchPartyService$Room.class
+com\aniparty\WatchPartyService.class
+com\aniparty\WatchPartyService$JoinResult.class
+com\aniparty\VideoItem.class
+com\aniparty\AnipartyApplication.class
+com\aniparty\SecurityConfiguration.class

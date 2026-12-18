@@ -1,0 +1,4 @@
+com\aniparty\AnipartyApplicationTests.class
+com\aniparty\WatchPartyWebSocketTests.class
+com\aniparty\WatchPartyWebSocketTests$MessageListener.class
+com\aniparty\WatchPartyServiceTests.class
